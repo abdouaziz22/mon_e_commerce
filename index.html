@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSenegal - Votre Boutique en Ligne</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-shopping-bag me-2"></i>ShopSenegal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produits">Produits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Catégories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4 animate-fade-in">Bienvenue chez ShopSenegal</h1>
+                    <p class="lead mb-4" style="color: blue;">Découvrez nos produits de qualité à des prix imbattables. Livraison rapide partout au Sénégal!</p>
+                    <a href="#produits" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-shopping-bag me-2"></i>Voir les Produits
+                    </a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-phone me-2"></i>Nous Contacter
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600" alt="Shopping" class="img-fluid rounded shadow-lg animate-slide-in">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shipping-fast fa-3x text-primary"></i>
+                        </div>
+                        <h4>Livraison Rapide</h4>
+                        <p class="text-muted">Livraison dans toutes les régions du Sénégal en 24-48h</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shield-alt fa-3x text-primary"></i>
+                        </div>
+                        <h4>Paiement Sécurisé</h4>
+                        <p class="text-muted">Transactions 100% sécurisées et protégées</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-headset fa-3x text-primary"></i>
+                        </div>
+                        <h4>Support 24/7</h4>
+                        <p class="text-muted">Service client disponible à tout moment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Nos Catégories</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="category-card">
+                        <img src="https://i.pinimg.com/1200x/8a/41/e9/8a41e9a78ad52a3c53635c9afb00fb58.jpg" alt="Électronique">
+                        <div class="category-overlay">
+                            <h5>Électronique</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="category-card">
+                        <img src="https://i.pinimg.com/1200x/b4/9e/1d/b49e1dded9ae5276b8d7b356d1e12025.jpg" alt="Mode">
+                        <div class="category-overlay">
+                            <h5>Mode</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="category-card">
+                        <img src="https://i.pinimg.com/736x/c9/df/66/c9df66624b185620b126235446bbda59.jpg" alt="Maison">
+                        <div class="category-overlay">
+                            <h5>Maison & Déco</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="category-card">
+                        <img src="https://i.pinimg.com/1200x/15/17/dc/1517dc087f78ab1b8c9aad125b1a9356.jpg" alt="Sport">
+                        <div class="category-overlay">
+                            <h5>Sport</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produits" class="products-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Produits Populaires</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="text-center mb-4">
+                <button class="btn btn-outline-primary mx-1 filter-btn active" data-filter="all">Tous</button>
+                <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="electronique">Électronique</button>
+                <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="mode">Mode</button>
+                <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="maison">Maison</button>
+            </div>
+
+            <div class="row g-4" id="products-container">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="electronique">
+                    <div class="product-card">
+                        <div class="product-badge">-20%</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/736x/e9/b7/73/e9b773473534ba6aa42c1f453a6c707f.jpg" alt="Casque Audio">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Casque Audio Premium</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="text-muted ms-2">(4.5)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">45.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="1" data-name="Casque Audio Premium" data-price="45000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="mode">
+                    <div class="product-card">
+                        <div class="product-badge bg-success">Nouveau</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/0e/f1/13/0ef113de4b877881bd328ee17f51f640.jpg" alt="Sneakers">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Sneakers Sport</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="text-muted ms-2">(5.0)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">35.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="2" data-name="Sneakers Sport" data-price="35000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="electronique">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/b4/f4/8d/b4f48d57675900fc59edd58c2cc7f771.jpg" alt="Montre Connectée">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Montre Connectée</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="text-muted ms-2">(4.0)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">65.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="3" data-name="Montre Connectée" data-price="65000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="maison">
+                    <div class="product-card">
+                        <div class="product-badge">-15%</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/736x/ae/ba/35/aeba350f0f3e342ac628d1f4ac4f58eb.jpg" alt="Lampe Design">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Lampe Design Moderne</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="text-muted ms-2">(4.5)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">25.500 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="4" data-name="Lampe Design Moderne" data-price="25500">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="mode">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/fb/54/21/fb5421e48064ddfb5966c7f6c2f43f70.jpg" alt="Sac à Dos">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Sac à Dos Élégant</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="text-muted ms-2">(5.0)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">28.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="5" data-name="Sac à Dos Élégant" data-price="28000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="electronique">
+                    <div class="product-card">
+                        <div class="product-badge bg-success">Nouveau</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/f1/59/fe/f159fe6e0873350a2caa133084be7f2f.jpg" alt="Lunettes">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Lunettes de Soleil</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="text-muted ms-2">(4.0)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">15.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="6" data-name="Lunettes de Soleil" data-price="15000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="maison">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/13/2f/1f/132f1f382be76fb76e6da0023cd0955d.jpg" alt="Coussin">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Coussin Décoratif</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="text-muted ms-2">(4.5)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">8500 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="7" data-name="Coussin Décoratif" data-price="8500">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-lg-3 col-md-4 col-sm-6 product-item" data-category="electronique">
+                    <div class="product-card">
+                        <div class="product-badge">-30%</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://i.pinimg.com/1200x/f7/4b/31/f74b31898f1930f2c3a9c63d32ed3fc3.jpg" alt="Ordinateur">
+                        </div>
+                        <div class="product-body">
+                            <h5 class="product-title">Ordinateur Portable</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="text-muted ms-2">(5.0)</span>
+                            </div>
+                            <div class="product-price mb-3">
+                                <span class="current-price">350.000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary w-100 add-to-cart" data-id="8" data-name="Ordinateur Portable" data-price="350000">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au Panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-2">Restez Informé!</h3>
+                    <p class="mb-0">Inscrivez-vous à notre newsletter pour recevoir nos offres exclusives</p>
+                </div>
+                <div class="col-lg-6">
+                    <form class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" class="form-control form-control-lg" placeholder="Votre email...">
+                            <button class="btn btn-light btn-lg" type="submit">
+                                <i class="fas fa-paper-plane me-2"></i>S'inscrire
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Contactez-Nous</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="contact-info">
+                        <div class="info-item mb-4">
+                            <i class="fas fa-user fa-2x text-primary mb-3"></i>
+                            <h5>Abdoul Aziz Senghor</h5>
+                            <p class="text-muted">Propriétaire</p>
+                        </div>
+                        <div class="info-item mb-4">
+                            <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                            <h5>Téléphone</h5>
+                            <p class="text-muted">
+                                <a href="tel:+221778902001" class="text-decoration-none">+221 77 890 20 01</a><br>
+                                <a href="tel:+221763238611" class="text-decoration-none">+221 76 323 86 11</a>
+                            </p>
+                        </div>
+                        <div class="info-item mb-4">
+                            <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                            <h5>Email</h5>
+                            <p class="text-muted">
+                                <a href="mailto:zizaritosenghor22@gmail.com" class="text-decoration-none">zizaritosenghor22@gmail.com</a>
+                            </p>
+                        </div>
+                        <div class="info-item mb-4">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                            <h5>Adresse</h5>
+                            <p class="text-muted">Saint Louis, Sénégal</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="btn btn-outline-primary btn-lg me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-outline-primary btn-lg me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-primary btn-lg me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="btn btn-outline-primary btn-lg"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control form-control-lg" placeholder="Votre nom" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control form-control-lg" placeholder="Votre email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control form-control-lg" placeholder="Votre téléphone">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control form-control-lg" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            <i class="fas fa-paper-plane me-2"></i>Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="footer bg-primary text-white py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <h4 class="fw-bold mb-3"><i class="fas fa-shopping-bag me-2"></i>ShopSenegal</h4>
+                <p class="text-white-50">Votre boutique en ligne de confiance pour tous vos besoins. Qualité garantie et livraison rapide.</p>
+            </div>
+
+            <div class="col-lg-2 col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">Liens Rapides</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Accueil</a></li>
+                    <li><a href="#produits" class="text-white-50 text-decoration-none">Produits</a></li>
+                    <li><a href="#categories" class="text-white-50 text-decoration-none">Catégories</a></li>
+                    <li><a href="#contact" class="text-white-50 text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">Informations</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">À Propos</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Conditions</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Politique de Confidentialité</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">Contact</h5>
+                <p class="text-white-50 mb-2"><i class="fas fa-phone me-2"></i> +221 77 890 20 01</p>
+                <p class="text-white-50 mb-2"><i class="fas fa-phone me-2"></i> +221 76 323 86 11</p>
+                <p class="text-white-50"><i class="fas fa-envelope me-2"></i> zizaritosenghor22@gmail.com</p>
+            </div>
+        </div>
+
+        <hr class="my-4" style="background-color: rgba(255,255,255,0.3);">
+
+        <div class="text-center">
+            <p class="mb-0 text-white-50">&copy; 2024 ShopSenegal - Abdoul Aziz Senghor. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
